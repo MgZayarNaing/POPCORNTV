@@ -1,4 +1,4 @@
-package com.popcorntv
+package com.dynamixwave.popcorntv
 
 import android.app.Application
 import com.facebook.react.PackageList
